@@ -29,7 +29,7 @@ import json
 import re
 
 # ========== CONFIGURATION – CHANGE THESE TWO ==========
-DISCORD_TOKEN = "MTUwNTk3NTg4MjU4ODg4NTA2Mg.GR0zRR.AnjzUISlc8sr24SMIsSWOxwi4aOn5eyheKYBJ4"      # ← YOUR DISCORD BOT TOKEN
+DISCORD_TOKEN = "Secret_token"      # ← YOUR DISCORD BOT TOKEN
 ALLOWED_USERS = [1431615801668010105]      # ← YOUR DISCORD USER ID
 
 PC_NAME = platform.node().upper()
